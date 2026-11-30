@@ -1,23 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T12:10:51Z",
+  "generated_at": "2026-11-30T14:06:21Z",
   "artifacts": [
-    {
-      "version": "0.6.5-next.1",
-      "os": "linux",
-      "arch": "amd64",
-      "filename": "axon-agent_0.6.5-next.1_linux_amd64.tar.gz",
-      "url": "https://taurine-technology.github.io/axon-dist/next/alpha/axon-agent_0.6.5-next.1_linux_amd64.tar.gz",
-      "sha256": "1df0bd22b58fe8953f52745b66bbab20cd29d07b6a76e85e2faf87f276bbf049"
-    },
-    {
-      "version": "0.6.5-next.1",
-      "os": "linux",
-      "arch": "arm64",
-      "filename": "axon-agent_0.6.5-next.1_linux_arm64.tar.gz",
-      "url": "https://taurine-technology.github.io/axon-dist/next/alpha/axon-agent_0.6.5-next.1_linux_arm64.tar.gz",
-      "sha256": "76ed196600046829800816a650d9c6ae2cbea2e7375dd07e5a3effa608c8a901"
-    },
     {
       "version": "0.6.5-next.2",
       "os": "linux",
@@ -49,6 +33,22 @@
       "filename": "axon-agent_0.6.5-next.sohail.1_linux_arm64.tar.gz",
       "url": "https://taurine-technology.github.io/axon-dist/next/alpha/axon-agent_0.6.5-next.sohail.1_linux_arm64.tar.gz",
       "sha256": "60e7847ca89109e6023234f41161cf8c630e5187600e2946a3223d3829f63832"
+    },
+    {
+      "version": "0.6.5-next.sohail.2",
+      "os": "linux",
+      "arch": "amd64",
+      "filename": "axon-agent_0.6.5-next.sohail.2_linux_amd64.tar.gz",
+      "url": "https://taurine-technology.github.io/axon-dist/next/alpha/axon-agent_0.6.5-next.sohail.2_linux_amd64.tar.gz",
+      "sha256": "ee67d1181e8580ad6fedd1cf46a1faf1e39f756257ef26d03cfb263debfe5525"
+    },
+    {
+      "version": "0.6.5-next.sohail.2",
+      "os": "linux",
+      "arch": "arm64",
+      "filename": "axon-agent_0.6.5-next.sohail.2_linux_arm64.tar.gz",
+      "url": "https://taurine-technology.github.io/axon-dist/next/alpha/axon-agent_0.6.5-next.sohail.2_linux_arm64.tar.gz",
+      "sha256": "75763e17067505b19601fa9da9ef7c07cd5ba17d818a30644f0453505382660a"
     }
   ]
 }
