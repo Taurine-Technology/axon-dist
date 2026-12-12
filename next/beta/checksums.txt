@@ -1,6 +1,6 @@
-ee67d1181e8580ad6fedd1cf46a1faf1e39f756257ef26d03cfb263debfe5525  axon-agent_0.6.5-next.sohail.2_linux_amd64.tar.gz
-75763e17067505b19601fa9da9ef7c07cd5ba17d818a30644f0453505382660a  axon-agent_0.6.5-next.sohail.2_linux_arm64.tar.gz
 ec5cdef02fd94aa53f580132e03ef6bffb62694aa0bf6fa20a0295a87ca27336  axon-agent_0.6.6-next.1_linux_amd64.tar.gz
 4afee8c8b428a9e8ea8b231148da7517c203b50da8ac9797d98e6d4027f2e16d  axon-agent_0.6.6-next.1_linux_arm64.tar.gz
 a1b57a0f55546c8f9cf8356518d28f9b5a973f7ead382c2bb327673852328a73  axon-agent_0.6.7-next.1_linux_amd64.tar.gz
 f5f117c73c276fcfda99c5a48b599871e6cad8c718e787f76766a178ed9125f6  axon-agent_0.6.7-next.1_linux_arm64.tar.gz
+57abc71e22e1b380003be001a6a11546af45c22890167fb33a854105a18f2bd2  axon-agent_0.6.7-next.2_linux_amd64.tar.gz
+5af1f09fb75aa9d9b85576f8431ab5d247a63b653f1654a2a8e961be048e6524  axon-agent_0.6.7-next.2_linux_arm64.tar.gz

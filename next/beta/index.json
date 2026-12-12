@@ -1,23 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T20:47:52Z",
+  "generated_at": "2026-12-12T10:01:21Z",
   "artifacts": [
-    {
-      "version": "0.6.5-next.sohail.2",
-      "os": "linux",
-      "arch": "amd64",
-      "filename": "axon-agent_0.6.5-next.sohail.2_linux_amd64.tar.gz",
-      "url": "https://taurine-technology.github.io/axon-dist/next/beta/axon-agent_0.6.5-next.sohail.2_linux_amd64.tar.gz",
-      "sha256": "ee67d1181e8580ad6fedd1cf46a1faf1e39f756257ef26d03cfb263debfe5525"
-    },
-    {
-      "version": "0.6.5-next.sohail.2",
-      "os": "linux",
-      "arch": "arm64",
-      "filename": "axon-agent_0.6.5-next.sohail.2_linux_arm64.tar.gz",
-      "url": "https://taurine-technology.github.io/axon-dist/next/beta/axon-agent_0.6.5-next.sohail.2_linux_arm64.tar.gz",
-      "sha256": "75763e17067505b19601fa9da9ef7c07cd5ba17d818a30644f0453505382660a"
-    },
     {
       "version": "0.6.6-next.1",
       "os": "linux",
@@ -49,6 +33,22 @@
       "filename": "axon-agent_0.6.7-next.1_linux_arm64.tar.gz",
       "url": "https://taurine-technology.github.io/axon-dist/next/beta/axon-agent_0.6.7-next.1_linux_arm64.tar.gz",
       "sha256": "f5f117c73c276fcfda99c5a48b599871e6cad8c718e787f76766a178ed9125f6"
+    },
+    {
+      "version": "0.6.7-next.2",
+      "os": "linux",
+      "arch": "amd64",
+      "filename": "axon-agent_0.6.7-next.2_linux_amd64.tar.gz",
+      "url": "https://taurine-technology.github.io/axon-dist/next/beta/axon-agent_0.6.7-next.2_linux_amd64.tar.gz",
+      "sha256": "57abc71e22e1b380003be001a6a11546af45c22890167fb33a854105a18f2bd2"
+    },
+    {
+      "version": "0.6.7-next.2",
+      "os": "linux",
+      "arch": "arm64",
+      "filename": "axon-agent_0.6.7-next.2_linux_arm64.tar.gz",
+      "url": "https://taurine-technology.github.io/axon-dist/next/beta/axon-agent_0.6.7-next.2_linux_arm64.tar.gz",
+      "sha256": "5af1f09fb75aa9d9b85576f8431ab5d247a63b653f1654a2a8e961be048e6524"
     }
   ]
 }
